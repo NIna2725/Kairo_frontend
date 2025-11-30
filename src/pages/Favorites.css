@@ -1,0 +1,25 @@
+.favorites-container {
+    max-width: 480px;
+    /* Simula ancho de móvil */
+    margin: 0 auto;
+    padding-bottom: 80px;
+    /* Espacio para navbar si la hubiera */
+    min-height: 100vh;
+    background: transparent;
+}
+
+.favorites-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 10px;
+}
+
+/* Ajustes específicos para que parezca una lista de app */
+.favorites-grid .card-pro {
+    margin: 0;
+    width: 100%;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+}
